@@ -41,7 +41,7 @@ st.title("Web nhận diện cảm xúc")
 st.write("Vui lòng nhập một nhận xét để biết nó là tích cực hay tiêu cực")
 
 #usern input
-user_input = st.text_area("Movie_Review")
+user_input = st.text_area("Nhập Review bằng tiếng anh nhé, nhập tiếng việt đéo đúng thì phải chịuuu")
 
 if st.button("Classify"):
   if not user_input or not user_input.strip():
